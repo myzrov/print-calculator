@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор стоимости печати</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <h1>Калькулятор стоимости печати</h1>
+    <p class="intro">Выберите услугу и укажите количество, чтобы узнать итоговую стоимость.</p>
+
+    <form id="calculator-form" novalidate>
+      <fieldset class="service-group" aria-describedby="service-error">
+        <legend>Услуга</legend>
+        <div class="service-options">
+          <label class="service-option">
+            <input type="radio" name="service" value="black">
+            <span>Ч/б печать A4 — 5 ₽ за страницу</span>
+          </label>
+          <label class="service-option">
+            <input type="radio" name="service" value="color">
+            <span>Цветная печать A4 — 15 ₽ за страницу</span>
+          </label>
+          <label class="service-option">
+            <input type="radio" name="service" value="pack100">
+            <span>Пакет «100 страниц ч/б» — 350 ₽ за пакет</span>
+          </label>
+        </div>
+      </fieldset>
+      <p id="service-error" class="error" role="alert" aria-live="assertive" hidden></p>
+
+      <div class="quantity-field">
+        <label for="quantity">Количество</label>
+        <input
+          id="quantity"
+          name="quantity"
+          type="text"
+          inputmode="numeric"
+          autocomplete="off"
+          aria-describedby="quantity-hint quantity-error"
+        >
+        <p id="quantity-hint" class="hint">Целое число от 1 до 10 000</p>
+        <p id="quantity-error" class="error" role="alert" aria-live="assertive" hidden></p>
+      </div>
+
+      <button type="submit" class="calculate-button">Рассчитать</button>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <p id="formula" class="formula"></p>
+      <p id="total" class="total"></p>
+    </section>
+  </main>
+</body>
+</html>

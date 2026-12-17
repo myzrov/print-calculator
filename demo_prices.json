@@ -1,0 +1,16 @@
+{
+  "service": "Печать документов",
+  "currency": "RUB",
+  "minQuantity": 1,
+  "maxQuantity": 10000,
+  "tariffs": [
+    { "code": "black", "name": "Ч/б печать A4", "price": 5, "unit": "за страницу" },
+    { "code": "color", "name": "Цветная печать A4", "price": 15, "unit": "за страницу" },
+    { "code": "pack100", "name": "Пакет «100 страниц ч/б»", "price": 350, "unit": "за пакет" }
+  ],
+  "examples": [
+    { "code": "black", "quantity": 12, "expected": 60 },
+    { "code": "color", "quantity": 7, "expected": 105 },
+    { "code": "pack100", "quantity": 2, "expected": 700 }
+  ]
+}

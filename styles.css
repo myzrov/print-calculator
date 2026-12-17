@@ -1,0 +1,200 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background-color: #f4f6f8;
+}
+
+.calculator {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #d5dce3;
+  border-radius: 8px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+
+.intro {
+  margin: 0 0 24px;
+  color: #3e4c59;
+}
+
+.service-group {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.service-group legend,
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.service-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 0;
+  padding: 10px 12px;
+  font-weight: 400;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.service-option input[type="radio"] {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: #1d4ed8;
+}
+
+.quantity-field {
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: inherit;
+  color: #1f2933;
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+}
+
+.hint {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  color: #52606d;
+}
+
+.error {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: #9f1c1c;
+  background-color: #fdecec;
+  border: 1px solid #d64545;
+  border-left-width: 5px;
+  border-radius: 4px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.calculate-button {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #1d4ed8;
+  border: 1px solid #1d4ed8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.calculate-button:hover {
+  background-color: #173ea5;
+}
+
+.result {
+  margin-top: 24px;
+  padding: 16px;
+  background-color: #f0f7ff;
+  border: 1px solid #9dc1e8;
+  border-radius: 6px;
+}
+
+.formula {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: #1f2933;
+}
+
+.total {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b3d91;
+}
+
+input[type="text"]:focus,
+input[type="radio"]:focus,
+.calculate-button:focus {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+input[type="text"]:focus:not(:focus-visible),
+input[type="radio"]:focus:not(:focus-visible),
+.calculate-button:focus:not(:focus-visible) {
+  outline: 3px solid #93c5fd;
+}
+
+.service-option:focus-within {
+  border-color: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .calculator {
+    padding: 18px 14px;
+  }
+
+  h1 {
+    font-size: 1.45rem;
+  }
+
+  .service-option {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  input[type="text"] {
+    min-height: 48px;
+    padding: 12px;
+    font-size: 1.05rem;
+  }
+
+  .calculate-button {
+    min-height: 50px;
+    font-size: 1.05rem;
+  }
+
+  .total {
+    font-size: 1.4rem;
+  }
+}

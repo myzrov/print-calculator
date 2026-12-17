@@ -1,0 +1,17 @@
+# Временные файлы ОС
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Временные файлы скриптов и браузера
+_tmp_screenshots/
+*.tmp
+*.log
+
+# Редакторы
+.vscode/
+.idea/
+
+# Секреты (в проекте не используются)
+.env
+.env.*
